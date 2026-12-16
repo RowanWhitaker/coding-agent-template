@@ -555,3 +555,11 @@ Confirm that:
 - **API keys** can now be per-user - users can override global API keys in their profile
 - **Breaking API changes**: If you have external integrations calling your API, they'll need to be updated to include authentication
 
+
+
+## Terms of Use
+This project is free for non-commercial study and personal use.
+Commercial licensing requires explicit written permission from the maintainer.
+Forking for personal learning is permitted.
+## Feedback
+Open an issue for questions.
