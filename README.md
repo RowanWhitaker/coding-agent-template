@@ -563,3 +563,31 @@ Commercial licensing requires explicit written permission from the maintainer.
 Forking for personal learning is permitted.
 ## Feedback
 Open an issue for questions.
+
+
+## Git Hooks
+
+coding-agent-template uses [pre-commit](https://pre-commit.com/) to run checks before every commit.
+
+### Install
+```bash
+# Install pre-commit (one-time)
+pip install pre-commit
+
+# Install hooks into your repo
+pre-commit install
+pre-commit install --hook-type commit-msg
+```
+
+### What the hooks run
+| Hook | Stage | What it does |
+|------|-------|-------------|
+| Spotless | pre-commit | Auto-format Java/Kotlin |
+| Checkstyle | pre-commit | Enforce style rules |
+| ktlint | pre-commit | Kotlin style check |
+| Conventional Commit | commit-msg | Validate commit format |
+
+### Skip a hook (emergency only)
+```bash
+git commit --no-verify -m 'fix: hotfix production'
+```
